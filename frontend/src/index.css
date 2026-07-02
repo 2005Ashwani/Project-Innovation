@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.row2,.row1{
+      color: #545454;
+      font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen-Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif;
+          line-height: 1.5;
+
+}
+
+.lin{
+   font-family: sans-serif;
+             font-size: 1rem;
+             font-weight: 600;
+                 
+                 flex-shrink: 8;
+                
+
+
+}
+
+
+.notes{
+    font-family:  -apple-system,BlinkMacSystemFont,Segoe UI,Fira Sans,Helvetica Neue,Arial,sans-serif;
+}
+
+.custom-checkbox {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: sans-serif;
+  user-select: none;
+}
+
+.custom-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  height: 20px;
+  width: 20px;
+  background-color: #ffffff; 
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+  display: inline-block;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.custom-checkbox input:checked ~ .checkmark {
+  background-color: #2196F3; 
+    border-color: #2196F3;
+}
+
+/*  checkmark indicator  */
+.checkmark::after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* checkmark icon when checked */
+.custom-checkbox input:checked ~ .checkmark::after {
+  display: block;
+}
+
+
+.page2_font{
+  font-family:PolySans-Median, sans-serif
+}
+
+.linespace{
+  line-height: 40px
+}
+
+
+
+/* // page -3  */
+.boxshadow{
+  /* box-shadow: [offset-x] [offset-y] [blur-radius] [spread-radius] [color] [inset] */
+    box-shadow: 5px 5px 12px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* // Sub Navbar  */
+.hov:hover{
+  background: rgb(168, 165, 165) -400px;
+  cursor: pointer;
+  color: #ffffffff;
+
+}
+
+
+@media screen and (max-width: 1197px) {
+  #hamber {
+    display: block; 
+  }
+  #searchbar {
+    display: none; 
+  }
+
+  #nonhamber {
+    display: none; 
+  }
+}
+
+
+/* page-4 */
+.boxsaded:hover{
+    box-shadow: 0px 0px 12px 2px rgba(0, 0, 0, 0.3);
+  /* box-shadow: inset 0px 0px 15px 5px rgba(0, 0, 0, 0.3); */
+
+}
+
+
+#DetailPageFont{
+   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;;
+}
+
